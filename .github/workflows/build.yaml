@@ -80,7 +80,7 @@ jobs:
       actions: read
       pull-requests: read
       artifact-metadata: write
-    uses: liatrio/autogov-workflows/.github/workflows/rw-build-image.yaml@87f718af25da40a2c74be608c06dccd5a3aca650 # v1.2.6
+    uses: liatrio/autogov-workflows/.github/workflows/rw-build-image.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
     secrets: inherit
     with:
       registry: ghcr.io
@@ -97,7 +97,7 @@ jobs:
       contents: write
       actions: read
       artifact-metadata: write
-    uses: liatrio/autogov-workflows/.github/workflows/rw-build-blob-offline.yaml@87f718af25da40a2c74be608c06dccd5a3aca650 # v1.2.6
+    uses: liatrio/autogov-workflows/.github/workflows/rw-build-blob-offline.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
     secrets: inherit
     with:
       subject-path: |
@@ -115,7 +115,7 @@ jobs:
       id-token: write
       contents: write
       actions: read
-    uses: liatrio/autogov-workflows/.github/workflows/rw-release.yaml@87f718af25da40a2c74be608c06dccd5a3aca650 # v1.2.6
+    uses: liatrio/autogov-workflows/.github/workflows/rw-release.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
     secrets: inherit
     with:
       mutations-config: .autogov-release.yaml
