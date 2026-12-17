@@ -8,7 +8,7 @@
 #   - input: schema["vsa-schema"]
 # custom:
 #  control_number: 8
-#  version: 1.1.15
+#  version: 1.1.16
 #  path: policies/governance
 #  filename: vsa_verification_result.rego
 package governance.vsa_verification_result
