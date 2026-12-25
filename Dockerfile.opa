@@ -3,7 +3,7 @@ FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e2
 
 RUN apk add --no-cache curl jq
 
-RUN curl -L -o /tmp/opa https://openpolicyagent.org/downloads/v1.23.0/opa_linux_amd64_static && \
+RUN curl -L -o /tmp/opa https://openpolicyagent.org/downloads/v1.23.2/opa_linux_amd64_static && \
     chmod 755 /tmp/opa && \
     mv /tmp/opa /usr/local/bin/opa
 

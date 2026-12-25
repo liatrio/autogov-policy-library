@@ -23,7 +23,7 @@ permissions:
   contents: read
 
 env:
-  OPA_VERSION: 1.23.0
+  OPA_VERSION: 1.23.2
   REGAL_VERSION: 0.43.0
 
 jobs:
