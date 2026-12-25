@@ -5,7 +5,7 @@
 # authors:
 # - AutoGov Team https://github.com/orgs/liatrio/teams/tag-autogov
 # custom:
-#  version: 1.1.16
+#  version: 1.1.17
 #  path: policies/security/bypass
 #  filename: bypass.rego
 package security.bypass

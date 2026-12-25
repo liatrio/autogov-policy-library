@@ -10,7 +10,7 @@
 #   - Certificate validation
 # entrypoint: true
 # custom:
-#  version: 1.1.16
+#  version: 1.1.17
 #  path: policies/governance
 #  filename: governance.rego
 package governance
