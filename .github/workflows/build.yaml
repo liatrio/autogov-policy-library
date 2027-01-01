@@ -80,11 +80,11 @@ jobs:
       actions: read
       pull-requests: read
       artifact-metadata: write
-    uses: liatrio/autogov-workflows/.github/workflows/rw-build-image.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
+    uses: liatrio/autogov-workflows/.github/workflows/rw-build-image.yaml@76c794a33e474517bb5021af03aa5b15c3918008 # v1.3.2
     secrets: inherit
     with:
       registry: ghcr.io
-      cert-identity: https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-image.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
+      cert-identity: https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-image.yaml@76c794a33e474517bb5021af03aa5b15c3918008 # v1.3.2
       policy-data-overlay: '{"source_review_thresholds":{"min_approvals":0}}'
       release-image: false
 
@@ -97,13 +97,13 @@ jobs:
       contents: write
       actions: read
       artifact-metadata: write
-    uses: liatrio/autogov-workflows/.github/workflows/rw-build-blob-offline.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
+    uses: liatrio/autogov-workflows/.github/workflows/rw-build-blob-offline.yaml@76c794a33e474517bb5021af03aa5b15c3918008 # v1.3.2
     secrets: inherit
     with:
       subject-path: |
         bundle.tar.gz
         schemas.tar.gz
-      cert-identity: https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-blob-offline.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
+      cert-identity: https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-blob-offline.yaml@76c794a33e474517bb5021af03aa5b15c3918008 # v1.3.2
       policy-data-overlay: '{"source_review_thresholds":{"min_approvals":0}}'
       autogov-version: c78ba4d39b3e7a2fc752389f738aeddd53b8eba5 # v1.4.5
       release-blob: false
@@ -115,7 +115,7 @@ jobs:
       id-token: write
       contents: write
       actions: read
-    uses: liatrio/autogov-workflows/.github/workflows/rw-release.yaml@bf44e0a2bbad6324ce05cc9db163a8f83679d0a9 # v1.3.0
+    uses: liatrio/autogov-workflows/.github/workflows/rw-release.yaml@76c794a33e474517bb5021af03aa5b15c3918008 # v1.3.2
     secrets: inherit
     with:
       mutations-config: .autogov-release.yaml
