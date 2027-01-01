@@ -24,7 +24,7 @@ permissions:
 
 env:
   OPA_VERSION: 1.23.2
-  REGAL_VERSION: 0.43.0
+  REGAL_VERSION: 0.45.0
 
 jobs:
   lint:
